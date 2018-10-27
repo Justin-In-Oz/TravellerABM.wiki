@@ -2,7 +2,7 @@ Welcome to the TravellerABM wiki!
 
 The question being answered by this Agent Based Model (ABM) is:
 * Can free traders be supported trade rules and Spinward Marches?
-* if they can not survive, what constraints need to be relaxed for them to do so?
+* If they can not survive, what constraints need to be relaxed for them to do so?
 
 On a real world level, free traders do exist. While my father was working in West New Britain Province in Papua New Guinea, there was an island trader who made rounds and brought in goods that were not produced locally, but there was a market for on the islands. You could speak with the captain and he would buy stuff in Rabaul and bring it to you when he was next in your port. 
 
